@@ -83,7 +83,7 @@ z = 995
 [[view.basic-gamelist.systems.el]]
 id = "help-system-view-wide"
 kind = "hints"
-rect = { h = "$help-system-view_rect_h_2", w = 0.96, x = 0.0, y = "$help-system-view_rect_y_2" }
+rect = { h = "$help-system-view_rect_h_2", w = 0.94792, x = 0.0, y = "$help-system-view_rect_y_2" }
 align = "right"
 badge = "$helpIconColor"
 color = "#999999FF"
@@ -107,7 +107,7 @@ axis = "horizontal"
 visible = "$system-carousel_visible"
 rect = { h = "$system-carousel_rect_h", w = 1.0, x = "$system-carousel_rect_x", y = "$system-carousel_rect_y" }
 anchor = "left"
-item = { h = "$system-carousel_item_h", image = "$system-carousel_item_image", text = "${item.name}", w = "$system-carousel_item_w" }
+item = { h = "$system-carousel_item_h", image = ["$system-carousel_item_image_0", "$system-carousel_item_image_1", "system.image"], text = "${item.name}", w = "$system-carousel_item_w" }
 loop = true
 opacity = 0.8
 selected = { opacity = 1.0, scale = 1.15 }
@@ -222,7 +222,7 @@ z = 995
 [[view.basic-gamelist.games.el]]
 id = "help-gamelist-view-wide"
 kind = "hints"
-rect = { h = "$help-system-view_rect_h_2", w = "$help-gamelist-view_rect_w", x = 0.0, y = "$help-system-view_rect_y_2" }
+rect = { h = "$help-system-view_rect_h_2", w = "$help-gamelist-view_rect_w", x = 0.0, y = "$help-gamelist-view_rect_y" }
 align = "$help-gamelist-view_align"
 badge = "$helpIconColor"
 color = "#999999FF"
@@ -250,6 +250,7 @@ row = "$game-list_row"
 scroll = "center"
 selected = { color = "#FFFFFFFF", fill = "$gamelistSelectorColor" }
 size = "$gamelistFontSize"
+whole_rows = true
 z = 200
 
 [[view.basic-gamelist.games.el]]
