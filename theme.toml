@@ -4,7 +4,7 @@ name = "Alekfull NX"
 default_view = "gamelist-metadata-on-miximage-gamelist"
 description = { en = "Alekfull NX by fagnerpc and anthonycaccese, from ES-DE: big system art, a card carousel and a light game list.", pt_BR = "Alekfull NX de fagnerpc e anthonycaccese, vindo do ES-DE: arte grande de cada sistema, carrossel de cartões e lista de jogos clara." }
 author = "fagnerpc (original Alekfull NX), anthonycaccese (ES-DE port); Arch R (conversion)"
-version = "1.0.1"
+version = "1.0.2"
 min_launcher = "0.6.0"
 license = "CC BY-NC-SA 2.0"
 accent = "$gamelistSelectorColor"
